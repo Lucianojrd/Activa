@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inicio - Activá</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="header-principal">
+    <div class="header-content">
+      <a href="inicio.html">
+        <img src="img/Acti-removebg-preview.png" alt="Símbolo Acti" class="header-simbolo-izq">
+      </a>
+      <a href="inicio.html">
+        <img src="img/LOGO-removebg-preview.png" alt="Logo principal Activá" class="header-logo-centro">
+      </a>
+    </div>
+  </header>
+  <nav class="nav-bar nav-lila">
+    <a href="inicio.html" class="active">Inicio</a>
+    <a href="crear-evento.html">Crear Evento</a>
+    <a href="favoritos.html">Favoritos</a>
+    <a href="perfil.html">Perfil</a>
+    <div class="nav-menu-dots">
+      <button class="btn-menu-dots" id="btn-menu-dots" title="Menú"><span>⋮</span></button>
+      <div class="menu-dots-dropdown" id="menu-dots-dropdown">
+        <button class="menu-dots-item" id="cerrar-sesion">Cerrar sesión</button>
+      </div>
+    </div>
+  </nav>
+  <main class="main-container">
+    <div class="fondo-animado">
+      <span class="emoji emoji1">🎾</span>
+      <span class="emoji emoji2">⚽</span>
+      <span class="emoji emoji3">🎸</span>
+      <span class="emoji emoji4">🎨</span>
+      <span class="emoji emoji5">📷</span>
+      <span class="emoji emoji6">🍕</span>
+      <span class="emoji emoji7">🏃‍♂️</span>
+      <span class="emoji emoji8">🎤</span>
+      <span class="emoji emoji9">🏀</span>
+      <span class="emoji emoji10">🧩</span>
+      <span class="emoji emoji11">🍔</span>
+      <span class="emoji emoji12">🎭</span>
+      <span class="emoji emoji13">🎹</span>
+      <span class="emoji emoji14">🏓</span>
+      <span class="emoji emoji15">🥗</span>
+      <span class="emoji emoji16">🎬</span>
+      <span class="emoji emoji17">🎯</span>
+      <span class="emoji emoji18">🏐</span>
+    </div>
+    <h1 class="inicio-titulo">Todos los Eventos</h1>
+    <p class="inicio-subtitulo">
+      Descubre actividades, eventos y personas que comparten tus intereses.
+    </p>
+    <div class="buscador-eventos">
+      <input type="text" id="buscador" placeholder="Buscar eventos por título, descripción o etiquetas...">
+    </div>
+    <!-- Todos los eventos con el mismo estilo, sin categorías ni tags -->
+    <section id="eventos-lista">
+      <div class="inicio-card-evento">
+        <h2 class="inicio-titulo-evento">Partido de Tenis Matutino</h2>
+        <p class="inicio-descripcion-evento">
+          Buscando compañeros para un partido amistoso de dobles. ¡Todos los niveles son bienvenidos!
+        </p>
+        <div class="inicio-detalles-evento">
+          <span><img src="img/calendario.png" alt="Fecha" class="icono-evento"> 14/01/2024</span>
+          <span><img src="img/reloj-circular.png" alt="Hora" class="icono-evento"> 9:00</span>
+          <span><img src="img/ubicacion.png" alt="Ubicación" class="icono-evento"> Parque Central</span>
+          <span>
+            <img src="img/personas.png" alt="Personas" class="icono-evento">
+            8/12 unidos <span class="evento-disponibles-texto">(4 lugares disponibles)</span>
+          </span>
+        </div>
+        <div class="inicio-bottom-row">
+          <div class="evento-organizador">
+            <img src="img/PERFIL1.jpg" alt="Foto Juan Pérez" class="inicio-organizador-foto">
+            <span class="inicio-organizador-nombre"><b>Organizado por</b><br>Juan Pérez</span>
+          </div>
+          <div class="evento-actions">
+            <button class="inicio-btn-favorito-nuevo"><img src="img/logo-estrella.png" alt="Favorito" class="icono-evento"></button>
+            <button class="inicio-btn-compartir-nuevo"><img src="img/logo-compartir.png" alt="Compartir" class="icono-evento"></button>
+            <button class="inicio-btn-unirse-nuevo">Unirse</button>
+          </div>
+        </div>
+      </div>
+      <!-- Evento 2 -->
+      <div class="inicio-card-evento">
+        <h2 class="inicio-titulo-evento">Taller de Fotografía Urbana</h2>
+        <p class="inicio-descripcion-evento">
+          Aprende técnicas de fotografía callejera y comparte tu pasión con otros aficionados.
+        </p>
+        <div class="inicio-detalles-evento">
+          <span><img src="img/calendario.png" alt="Fecha" class="icono-evento"> 20/01/2024</span>
+          <span><img src="img/reloj-circular.png" alt="Hora" class="icono-evento"> 17:00</span>
+          <span><img src="img/ubicacion.png" alt="Ubicación" class="icono-evento"> Distrito de Artes</span>
+         <span>
+            <img src="img/personas.png" alt="Personas" class="icono-evento">
+            8/12 unidos <span class="evento-disponibles-texto">(4 lugares disponibles)</span>
+          </span>
+        </div>
+        <div class="inicio-bottom-row">
+          <div class="evento-organizador">
+            <img src="img/PERFIL2.webp" alt="Foto Laura Gómez" class="inicio-organizador-foto">
+            <span class="inicio-organizador-nombre"><b>Organizado por</b><br>Laura Gómez</span>
+          </div>
+          <div class="evento-actions">
+            <button class="inicio-btn-favorito-nuevo"><img src="img/logo-estrella.png" alt="Favorito" class="icono-evento"></button>
+            <button class="inicio-btn-compartir-nuevo"><img src="img/logo-compartir.png" alt="Compartir" class="icono-evento"></button>
+            <button class="inicio-btn-unirse-nuevo">Unirse</button>
+          </div>
+        </div>
+      </div>
+      <!-- Evento 3 -->
+      <div class="inicio-card-evento">
+        <h2 class="inicio-titulo-evento">Clase de Cocina: Pasta Italiana</h2>
+        <p class="inicio-descripcion-evento">
+          ¡Aprende a hacer pasta italiana auténtica desde cero! Todos los ingredientes incluidos.
+        </p>
+        <div class="inicio-detalles-evento">
+          <span><img src="img/calendario.png" alt="Fecha" class="icono-evento"> 18/01/2024</span>
+          <span><img src="img/reloj-circular.png" alt="Hora" class="icono-evento"> 18:00</span>
+          <span><img src="img/ubicacion.png" alt="Ubicación" class="icono-evento"> Cocina Comunitaria</span>
+          <span>
+            <img src="img/personas.png" alt="Personas" class="icono-evento">
+            8/12 unidos <span class="evento-disponibles-texto">(4 lugares disponibles)</span>
+          </span>
+        </div>
+        <div class="inicio-bottom-row">
+          <div class="evento-organizador">
+            <img src="img/PERFIL3.webp" alt="Foto Isabella Romano" class="inicio-organizador-foto">
+            <span class="inicio-organizador-nombre"><b>Organizado por</b><br>Isabella Romano</span>
+          </div>
+          <div class="evento-actions">
+            <button class="inicio-btn-favorito-nuevo"><img src="img/logo-estrella.png" alt="Favorito" class="icono-evento"></button>
+            <button class="inicio-btn-compartir-nuevo"><img src="img/logo-compartir.png" alt="Compartir" class="icono-evento"></button>
+            <button class="inicio-btn-unirse-nuevo">Unirse</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer-tfi">
+    TFI INGENIERIA EN SISTEMAS DE INFORMACION 2025. AUTORES : MAROSECK YELENKA Y RUIZ DIAZ LUCIANO
+  </footer>
+  <script src="script/script.js"></script>
+</body>
+</html>
